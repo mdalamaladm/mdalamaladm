@@ -1,16 +1,15 @@
-## Hi there 👋
+Hi there 👋 I'm Muhammad Dzaky Alamsyah
 
-<!--
-**mdalamaladm/mdalamaladm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a product engineer with 3+ years of professional experience, focused on turning real-world problems into practical software products.
 
-Here are some ideas to get you started:
+I built [Tarjamah](https://tarjamah.id), a web application for discovering and reading translated Islamic books, handling everything from frontend and backend development to deployment.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I also built [DurusAud CLI](https://github.com/mdalamaladm/DurusAud), a Bash and FFmpeg automation tool that reduced my repetitive batch audio-editing workflow from nearly a full day to just a few minutes.
+
+I work primarily with TypeScript, JavaScript, Vue/Nuxt, React/Next.js, and Node.js, with experience across backend development and infrastructure.
+
+I enjoy building things from scratch, understanding problems deeply, and finding simpler ways to get things done.
+
+Check out my projects below 👇
+
+💬 Let's connect on LinkedIn: https://linkedin.com/in/muhammad-dzaky-alam-465155211
