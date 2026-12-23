@@ -1,6 +1,6 @@
 Hi there 👋 I'm Muhammad Dzaky Alamsyah
 
-I'm a product engineer with 3+ years of professional experience, focused on turning real-world problems into practical software products.
+I'm a software engineer with 3+ years of professional experience, focused on turning real-world problems into practical software solutions.
 
 I built [Tarjamah](https://tarjamah.id), a web application for discovering and reading translated Islamic books, handling everything from frontend and backend development to deployment.
 
